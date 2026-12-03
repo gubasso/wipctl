@@ -9,7 +9,7 @@
     # `.envrc` only warns when a newer release is out. The operator moves the
     # tag and the lock together with `flake-edit update release-kit`.
     release-kit = {
-      url = "github:gubasso/release-kit/v0.10.3";
+      url = "github:gubasso/release-kit/v0.12.4";
       # rk's own flake pins an earlier rk and an sdd for its own development.
       # The empty follows drops the nested rk, and the sdd follows the one
       # below, so the lock carries one rk and one sdd. Its rust-overlay follows

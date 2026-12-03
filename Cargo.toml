@@ -56,6 +56,11 @@ exclude = [
   "/clippy.toml",
   "/.markdownlint-cli2.jsonc",
   "/.markdownlint",
+  # The agent skills that release-kit and spec-driven-docs land. They guide work
+  # on this repository, and release-plz would attribute each landing that
+  # rewrites one to the package.
+  "/.agents",
+  "/.claude",
 ]
 
 [dependencies]
