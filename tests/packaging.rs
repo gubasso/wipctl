@@ -20,7 +20,12 @@ use std::process::Command;
 const REQUIRED: [&str; 3] = ["LICENSE-APACHE", "LICENSE-MIT", "README.md"];
 
 /// Directory prefixes only the development of this repository reads.
-const DEVELOPMENT_ONLY: [&str; 2] = [".release-kit/", ".spec-driven-docs/"];
+const DEVELOPMENT_ONLY: [&str; 4] = [
+    ".agents/",
+    ".claude/",
+    ".release-kit/",
+    ".spec-driven-docs/",
+];
 
 /// Report every way `files` breaks the published-file-set contract.
 fn violations(files: &[&str]) -> Vec<String> {
