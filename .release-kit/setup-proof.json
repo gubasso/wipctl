@@ -1,7 +1,7 @@
 {
   "schema": "rk.setup-proof/1",
-  "rk_version": "0.9.15",
-  "verified_at": "2026-11-13T15:07:59Z",
+  "rk_version": "0.10.3",
+  "verified_at": "2026-12-03T00:43:50Z",
   "subject": {
     "target": {
       "bot_app_id": "",
